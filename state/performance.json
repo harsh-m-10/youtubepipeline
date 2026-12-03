@@ -160,7 +160,7 @@
     "avg_view_pct": 40.0
   },
   "8OXatvNyq4o": {
-    "views": 69,
+    "views": 70,
     "likes": 1,
     "comments": 1,
     "title": "Coca-Cola's Brain Tonic Roots",
@@ -250,7 +250,7 @@
     "avg_view_pct": 38.3
   },
   "zdsPuZ09Cvk": {
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 1,
     "title": "Deadline’s Deadly Origin: The 56,000‑Victim Prison Line",
@@ -426,8 +426,8 @@
     "title": "1848 Spruce Sap: The First Commercial Chewing Gum",
     "date": "2026-07-30",
     "minutes_watched": 2.0,
-    "avg_view_sec": 28.0,
-    "avg_view_pct": 37.5
+    "avg_view_sec": 26.0,
+    "avg_view_pct": 35.5
   },
   "mVyGPr8owQs": {
     "views": 34,
@@ -850,7 +850,7 @@
     "avg_view_pct": 37.1
   },
   "qRguNgWZVRk": {
-    "views": 128,
+    "views": 129,
     "likes": 0,
     "comments": 1,
     "title": "12‑Day, 62‑Mile Traffic Jam on China’s Highway",
@@ -925,9 +925,9 @@
     "comments": 3,
     "title": "How Joseph Fry Invented the First Solid Chocolate Bar in 1847",
     "date": "2026-10-11",
-    "minutes_watched": 15.0,
+    "minutes_watched": 16.0,
     "avg_view_sec": 16.0,
-    "avg_view_pct": 28.7
+    "avg_view_pct": 28.6
   },
   "d5nFT0IAfZ0": {
     "views": 46,
@@ -1076,8 +1076,8 @@
     "title": "Ancient Sumerian Clay Tablets Reveal the World’s First Recipes",
     "date": "2026-10-27",
     "minutes_watched": 8.0,
-    "avg_view_sec": 17.0,
-    "avg_view_pct": 38.1
+    "avg_view_sec": 16.0,
+    "avg_view_pct": 36.7
   },
   "q-xK19IkE_Q": {
     "views": 27,
@@ -1137,7 +1137,7 @@
     "date": "2026-11-02",
     "minutes_watched": 51.0,
     "avg_view_sec": 27.0,
-    "avg_view_pct": 42.0
+    "avg_view_pct": 41.9
   },
   "Kwsh779Cymc": {
     "views": 21,
@@ -1195,9 +1195,9 @@
     "comments": 1,
     "title": "William Oughtred’s 1631 Birth of the × Multiplication Sign",
     "date": "2026-11-08",
-    "minutes_watched": 3.0,
-    "avg_view_sec": 12.0,
-    "avg_view_pct": 15.4
+    "minutes_watched": 4.0,
+    "avg_view_sec": 11.0,
+    "avg_view_pct": 15.0
   },
   "DnI_jDIJKZc": {
     "views": 7,
@@ -1267,7 +1267,7 @@
     "date": "2026-11-15",
     "minutes_watched": 13.0,
     "avg_view_sec": 18.0,
-    "avg_view_pct": 37.5
+    "avg_view_pct": 36.8
   },
   "iFxsFrLB3a0": {
     "views": 7,
@@ -1310,7 +1310,7 @@
     "avg_view_pct": 0.0
   },
   "529E4FSNQgI": {
-    "views": 10,
+    "views": 12,
     "likes": 0,
     "comments": 1,
     "title": "How a 1920 Czech Play Invented the Word “Robot”",
@@ -1380,7 +1380,7 @@
     "avg_view_pct": 40.4
   },
   "pr1aTsFFOds": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "comments": 1,
     "title": "Coca‑Cola’s Original Cocaine Kick Revealed",
@@ -1404,6 +1404,9 @@
     "likes": 0,
     "comments": 1,
     "title": "Karaoke Means “Empty Orchestra” – The Word’s Surprising Origin",
-    "date": "2026-12-01"
+    "date": "2026-12-01",
+    "minutes_watched": 0.0,
+    "avg_view_sec": 4.0,
+    "avg_view_pct": 5.1
   }
 }

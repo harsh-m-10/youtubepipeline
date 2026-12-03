@@ -1320,5 +1320,14 @@
     "ig_media_id": null,
     "commented": true,
     "score": 6.5
+  },
+  {
+    "date": "2026-12-03",
+    "belief": "The average piano has 12,000 moving parts.",
+    "title": "12,000 Moving Parts Inside a Piano",
+    "video_id": "3k2PToupoAA",
+    "ig_media_id": null,
+    "commented": false,
+    "score": 5.0
   }
 ]
