@@ -166,8 +166,8 @@
     "title": "Coca-Cola's Brain Tonic Roots",
     "date": "2026-06-29",
     "minutes_watched": 3.0,
-    "avg_view_sec": 14.0,
-    "avg_view_pct": 29.1
+    "avg_view_sec": 18.0,
+    "avg_view_pct": 36.1
   },
   "13a7J0X0KNs": {
     "views": 64,
@@ -270,7 +270,7 @@
     "avg_view_pct": 42.1
   },
   "3S6XoXmPE6o": {
-    "views": 1564,
+    "views": 1565,
     "likes": 19,
     "comments": 2,
     "title": "The $100,000 U.S. Banknote That Never Hit Public Hands",
@@ -425,9 +425,9 @@
     "comments": 1,
     "title": "1848 Spruce Sap: The First Commercial Chewing Gum",
     "date": "2026-07-30",
-    "minutes_watched": 2.0,
-    "avg_view_sec": 26.0,
-    "avg_view_pct": 35.5
+    "minutes_watched": 3.0,
+    "avg_view_sec": 27.0,
+    "avg_view_pct": 36.9
   },
   "mVyGPr8owQs": {
     "views": 34,
@@ -550,7 +550,7 @@
     "avg_view_pct": 30.3
   },
   "bBYeXy90LzM": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "comments": 1,
     "title": "Why US Dollar Bills Aren’t Paper But Cotton‑Linen Fabric",
@@ -660,7 +660,7 @@
     "avg_view_pct": 36.8
   },
   "gO6qYdTx54Y": {
-    "views": 291,
+    "views": 292,
     "likes": 0,
     "comments": 1,
     "title": "The Word “Nerd” First Appeared in a Dr. Seuss Book (1950)",
@@ -750,7 +750,7 @@
     "avg_view_pct": 30.9
   },
   "ddwtbMBZng8": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "comments": 1,
     "title": "Why ZIP Means Zone Improvement Plan",
@@ -760,7 +760,7 @@
     "avg_view_pct": 123.7
   },
   "swJjTwNsUks": {
-    "views": 141,
+    "views": 142,
     "likes": 11,
     "comments": 1,
     "title": "The Nine‑Yard Ammo Belt Behind “Whole Nine Yards”",
@@ -780,7 +780,7 @@
     "avg_view_pct": 41.1
   },
   "FcgVFO6v6ho": {
-    "views": 32,
+    "views": 33,
     "likes": 2,
     "comments": 1,
     "title": "Coffee packs as many polyphenols as a glass of red wine",
@@ -980,7 +980,7 @@
     "avg_view_pct": 38.1
   },
   "5AbNKGJ5-jQ": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 1,
     "title": "McDonald's fries were 93% beef tallow",
@@ -1010,7 +1010,7 @@
     "avg_view_pct": 33.5
   },
   "LpyTP-FUW2Q": {
-    "views": 46,
+    "views": 47,
     "likes": 0,
     "comments": 1,
     "title": "PHP: From Personal Home Page to Hypertext Preprocessor",
@@ -1126,8 +1126,8 @@
     "title": "The Drag Queen Origin of “Spill the Tea”",
     "date": "2026-11-01",
     "minutes_watched": 2.0,
-    "avg_view_sec": 12.0,
-    "avg_view_pct": 21.1
+    "avg_view_sec": 16.0,
+    "avg_view_pct": 27.4
   },
   "0efZWNgGrcY": {
     "views": 1003,
@@ -1380,14 +1380,14 @@
     "avg_view_pct": 40.4
   },
   "pr1aTsFFOds": {
-    "views": 32,
+    "views": 34,
     "likes": 0,
     "comments": 1,
     "title": "Coca‑Cola’s Original Cocaine Kick Revealed",
     "date": "2026-11-28",
-    "minutes_watched": 1.0,
-    "avg_view_sec": 12.0,
-    "avg_view_pct": 31.6
+    "minutes_watched": 3.0,
+    "avg_view_sec": 15.0,
+    "avg_view_pct": 38.9
   },
   "2BLRQxJbfJs": {
     "views": 9,
@@ -1396,8 +1396,8 @@
     "title": "85‑Character Hill: New Zealand’s Longest Place Name",
     "date": "2026-11-29",
     "minutes_watched": 0.0,
-    "avg_view_sec": 0.0,
-    "avg_view_pct": 0.0
+    "avg_view_sec": 8.0,
+    "avg_view_pct": 16.5
   },
   "zTTEbXKUKLc": {
     "views": 11,
@@ -1406,7 +1406,14 @@
     "title": "Karaoke Means “Empty Orchestra” – The Word’s Surprising Origin",
     "date": "2026-12-01",
     "minutes_watched": 0.0,
-    "avg_view_sec": 4.0,
-    "avg_view_pct": 5.1
+    "avg_view_sec": 5.0,
+    "avg_view_pct": 7.1
+  },
+  "3k2PToupoAA": {
+    "views": 12,
+    "likes": 0,
+    "comments": 0,
+    "title": "12,000 Moving Parts Inside a Piano",
+    "date": "2026-12-03"
   }
 }
