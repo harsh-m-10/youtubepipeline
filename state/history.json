@@ -1329,5 +1329,14 @@
     "ig_media_id": null,
     "commented": true,
     "score": 5.0
+  },
+  {
+    "date": "2026-12-04",
+    "belief": "The word \"quiz\" was popularized in 1791 when a Dublin theater owner made a bet that he could introduce a new word into the language within 24 hours.",
+    "title": "How a 1791 Dublin Bet Turned 'Quiz' into a Global Word",
+    "video_id": "gSogyUZ-VxM",
+    "ig_media_id": null,
+    "commented": false,
+    "score": 6.0
   }
 ]
